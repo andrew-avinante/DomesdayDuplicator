@@ -6,7 +6,8 @@
 	url = git@github.com:simoninns/DomesdayDuplicator-firmware.git
 [submodule "gui-app"]
 	path = gui-app
-	url = git@github.com:simoninns/DomesdayDuplicator-gui-app.git
+	url = git@github.com:andrew-avinante/DomesdayDuplicator-gui-app.git
+	branch = remote-control
 [submodule "docs"]
 	path = docs
 	url = https://github.com/simoninns/DomesdayDuplicator-docs
